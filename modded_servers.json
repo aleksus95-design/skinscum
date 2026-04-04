@@ -11,18 +11,6 @@
       "battlemetrics_url": "https://www.battlemetrics.com/servers/scum/38120866",
       "server_source": "modded",
       "status": "modded"
-    },
-    {
-      "name": "❤❤❤❤★★ PANDA BASE ★★5222 (PVP+PVE/ 2x Loot/2x Zombies) US",
-      "connect_address": "79.127.219.99:7242",
-      "country": "US",
-      "description": "",
-      "owner": "",
-      "repo": "",
-      "branch": "main",
-      "battlemetrics_url": "https://www.battlemetrics.com/servers/scum/38378041",
-      "server_source": "modded",
-      "status": "modded"
     }
   ]
 }
